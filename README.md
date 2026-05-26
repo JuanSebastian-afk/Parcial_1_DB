@@ -31,4 +31,4 @@ Una vez los contenedores estuvieron en ejecución, se realizaron los siguientes 
 3. Modelo de Datos (DDL): Se definieron las tablas (usuario, empleado, servicio, turno, ciudad, notificacion y medio_contacto) siguiendo los requerimientos del sistema.
 4. Carga de Datos (DML): Se insertaron 10 registros en cada tabla de la base de datos.
 
-Podrá encontrar los scripts SQL con el código DDL y DML en los archivos de este repositorio.
+Podrá encontrar los scripts SQL con el código DDL y DML en los archivos de este repositorio. Y el video con la realización de la base de datos en el enlace: https://drive.google.com/file/d/1IYavilya_xbUBUWr7D8J7SM45IPsZsbf/view?usp=sharing
